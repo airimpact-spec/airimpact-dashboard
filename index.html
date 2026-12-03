@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>AirImpact</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      // Apply saved theme before first paint (no flash).
+      (function () {
+        try {
+          var t = localStorage.getItem('airimpact-theme') || 'system';
+          var dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        } catch (e) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="./index-DyX8WaQ1.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-j79nZQpR.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
